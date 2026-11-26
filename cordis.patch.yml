@@ -1,0 +1,11 @@
+# GeoSeeker bundle layer. The profile's own patch can disable this row.
+- insert:
+    - id: geoseeker
+      name: '@local/dsh-geoseeker'
+      # Optional settings (all have defaults):
+      # pythonPath: 'C:\...\python.exe'
+      # dataDir: 'C:\Users\you\.dsh\geoseeker'
+      # runTimeoutMs: 20000
+      # seedBuiltins: true
+      # maxUploadBytes: 26214400
+      config: {}

@@ -1,0 +1,62 @@
+{
+  "name": "@local/dsh-geoseeker",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/The-BJX/dsh-geoseeker.git"
+  },
+  "type": "module",
+  "description": "GeoSeeker: a node-graph image geolocation workbench for DeepSeek Harness, with Python-computed nodes.",
+  "icon": "./icon.svg",
+  "main": "entry.js",
+  "exports": {
+    ".": "./entry.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "entry.js",
+    "client.js",
+    "src",
+    "builtin",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build:client": "node tools/build-client.mjs",
+    "test:host": "node tools/test-host.mjs",
+    "test:rpc": "node tools/test-rpc.mjs",
+    "test:e2e": "node tools/test-e2e.mjs",
+    "test:corner": "node tools/test-corner.mjs",
+    "test:zoom": "node tools/test-zoom.mjs",
+    "test:map": "node tools/test-map.mjs",
+    "test:inspector": "node tools/test-inspector.mjs",
+    "test:panel": "node tools/test-panel.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GeoSeeker",
+    "description": "A node-graph image geolocation workbench: pick landmarks, solve camera position and heading with Python nodes, and cross-check the sun.",
+    "detail": "docs/DETAIL.md"
+  }
+}

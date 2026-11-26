@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GeoSeeker 地理寻踪",
+    "description": "节点图式图片地理定位工作台：选取地标，用 Python 节点解算相机位置与朝向，并用太阳位置交叉验证。",
+    "detail": "docs/DETAIL.md"
+  }
+}
